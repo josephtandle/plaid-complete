@@ -1,0 +1,17 @@
+name: plaid-complete
+display_name: "Plaid Complete"
+description: "Complete Plaid MCP server. Link bank accounts, fetch transactions, verify identity, check balances, and pull investment data — all from your AI assistant."
+tagline: "Stop manually pulling bank data for every fintech workflow."
+version: 1
+runtime: typescript
+env:
+  - name: PLAID_CLIENT_ID
+    description: Plaid client ID
+    required: true
+  - name: PLAID_SECRET
+    description: Plaid secret key
+    required: true
+  - name: PLAID_ENV
+    description: Plaid environment (sandbox, development, or production)
+    required: true
+tags: [plaid, banking, fintech, transactions, identity, investments, open-banking]
